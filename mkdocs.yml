@@ -45,6 +45,7 @@ theme:
       access: octicons/accessibility-inset-16
       action: fontawesome/solid/bullhorn
       resource: fontawesome/solid/toolbox
+      psy110: fontawesome/solid/people-roof
 
 extra:
   tags:
@@ -55,6 +56,7 @@ extra:
     Mental Health: mh
     Call to Action: action
     Resources: resource
+    PSY110: psy110
   social:
      - icon: fontawesome/brands/discord 
        link: https://discord.gg/DhXS3xFAyk
@@ -62,27 +64,32 @@ extra:
   
 copyright: Copyright &copy; 2025 Community Psychology Students Worldwide
 
-nav: 
-  - Home: index.md
-  - About: 
-      - Overview: about.md
-      - How to Contribute: contribute.md
+nav:
+  - Home: 'index.md'
+  - About:
+      - Overview: 'about.md'
+      - How to Contribute: 'contribute.md'
       #- Tags: Extras/tags.md
   - Student Power:
-      - Grad Student Demographics: Student-Power/student-stats.md
-      - SCRA Student Publications: Student-Power/SCRA-student-reps.md
+      - Grad Student Demographics: 'Student-Power/student-stats.md'
+      - SCRA Student Publications: 'Student-Power/SCRA-student-reps.md'
+      - PSY 110 Corner:
+          - Overview: 'Student-Power/Psy110/Info.md'
+          - Fall 2026:
+              - Sample Paper: 'Student-Power/Psy110/Fall 2026/Sample-Paper.md'
+          #- Spring 2026:
       #- Grad Faculty Demographics: Student-Power/faculty-stats.md
       #- Student Organising & Unions: Student-Power/student-organising.md
       #- Accessibility & Ableism: Student-Power/student-accessibility.md
       #- Mental Health: Student-Power/student-mh.md
   - Teaching:
-      - Graduate Student Instructors: Teaching/gradinstructors.md
-      - Resistance to Censorship: Teaching/attacks-dei-higher-ed.md
+      - Graduate Student Instructors: 'Teaching/gradinstructors.md'
+      - Resistance to Censorship: 'Teaching/attacks-dei-higher-ed.md'
       #- Critical Educational Praxis: Teaching/critical-ed-praxis.md
       #- Resources: Teaching/teaching.md
-  - Free Library: library.md
-  - Journals: journals.md
-  - Program Map: map.md
+  - Free Library: 'library.md'
+  - Journals: 'journals.md'
+  - Program Map: 'map.md'
 
 markdown_extensions:
   - admonition
@@ -125,9 +132,7 @@ plugins:
       tags_file: Extras/tags.md
   - privacy
   - search
-  - open-in-new-tab
   - glightbox
   - git-revision-date:
       modify_md: true
       as_datetime: false
-  - mkdocs-pdf
